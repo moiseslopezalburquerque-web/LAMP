@@ -1,10 +1,16 @@
 first we install the virtual machine where all the services will be:
 we choose the ISO image we want for the machine, in this case ubuntu server 24.04 LTS version.
+
 ![](imagenes_web/Pasted%20image%2020251108182630.png)
+
 we choose the number of CPUs and the amount of memory (RAM):
+
 ![](imagenes_web/Pasted%20image%2020251108182811.png)
+
 the virtual machine's space:
+
 ![](imagenes_web/Pasted%20image%2020251108182825.png)
+
 the remaining machine setup: 
 ![](imagenes_web/Pasted%20image%2020251108182840.png)
 
